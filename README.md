@@ -4,7 +4,7 @@ A personal portfolio website built using React and Vite, showcasing my profile, 
 
 ## Links
 - **GitHub Repository:** [https://github.com/fayas0077/__Portfolio.git]
-- **Live Website:** [portfolio-6wvt-k0yprgprh-fayas0077s-projects.vercel.app]
+- **Live Website:** [https://portfolio-6wvt.vercel.app/]
 
 ## 🛠️ Tech Stack
 - React
